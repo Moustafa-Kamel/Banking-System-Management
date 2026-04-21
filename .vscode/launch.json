@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "configurations": [
+    {
+      "name": "Run Banking System",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/banking_app",
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "/usr/bin/gdb",
+      "preLaunchTask": "build-banking",
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "/home/mostafa/Desktop/Fundamentals/OOP/BankingSystem/SourceFiles",
+      "program": "/home/mostafa/Desktop/Fundamentals/OOP/BankingSystem/SourceFiles/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

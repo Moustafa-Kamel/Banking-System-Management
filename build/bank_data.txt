@@ -1,0 +1,8 @@
+Account|Moustafa|7|1001|800|1111|1
+Account|Abdo|10|1002|100|2222|1
+User|Moustafa|7|mostafa_k|m@email.com|owner|1234
+User|Abdo|10|Abdo_A|a@email.com|customer|5678
+User|Moustafa|7|mostafa_k|m@email.com|owner|1234
+User|Abdo|10|Abdo_A|a@email.com|customer|5678
+User|Moustafa|7|mostafa_k|m@email.com|owner|1234
+User|Abdo|10|Abdo_A|a@email.com|customer|5678

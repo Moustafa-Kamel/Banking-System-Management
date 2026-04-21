@@ -1,0 +1,23 @@
+{
+    "tasks": [
+        {
+            "label": "build-banking",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "-std=c++17",
+                "SourceFiles/*.cpp",
+                "-I", "HeaderFiles",
+                "-o", "build/banking_app"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": "build"
+        },
+
+    ],
+    "version": "2.0.0"
+}
